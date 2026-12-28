@@ -2,7 +2,7 @@
 
 A complete simulation model of a **single-phase, two-stage grid-connected photovoltaic (PV) inverter** featuring Perturb & Observe (P&O) Maximum Power Point Tracking (MPPT), DC-link voltage regulation, Phase-Locked Loop (PLL) grid synchronization, and an LCL harmonic filter compliant with **IEEE 1547**.
 
-![System Architecture](images/01_simulink_architecture.png)
+![System Architecture](images/01_simulnik_architecture.png)
 
 ---
 
